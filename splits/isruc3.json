@@ -1,0 +1,242 @@
+{
+  "dataset": "ISRUC-Sleep-III",
+  "channel": "C3-A2",
+  "sample_rate": 100,
+  "sequence_epochs": 10,
+  "expected_epochs": 8889,
+  "expected_targets": 8799,
+  "recordings": [
+    {
+      "file": "ISRUCIII_01.npz",
+      "subject": 1,
+      "epochs": 954
+    },
+    {
+      "file": "ISRUCIII_02.npz",
+      "subject": 2,
+      "epochs": 941
+    },
+    {
+      "file": "ISRUCIII_03.npz",
+      "subject": 3,
+      "epochs": 824
+    },
+    {
+      "file": "ISRUCIII_04.npz",
+      "subject": 4,
+      "epochs": 794
+    },
+    {
+      "file": "ISRUCIII_05.npz",
+      "subject": 5,
+      "epochs": 944
+    },
+    {
+      "file": "ISRUCIII_06.npz",
+      "subject": 6,
+      "epochs": 853
+    },
+    {
+      "file": "ISRUCIII_07.npz",
+      "subject": 7,
+      "epochs": 814
+    },
+    {
+      "file": "ISRUCIII_08.npz",
+      "subject": 8,
+      "epochs": 1000
+    },
+    {
+      "file": "ISRUCIII_09.npz",
+      "subject": 9,
+      "epochs": 969
+    },
+    {
+      "file": "ISRUCIII_10.npz",
+      "subject": 10,
+      "epochs": 796
+    }
+  ],
+  "folds": [
+    {
+      "train": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "val": [
+        2
+      ],
+      "test": [
+        1
+      ]
+    },
+    {
+      "train": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "val": [
+        3
+      ],
+      "test": [
+        2
+      ]
+    },
+    {
+      "train": [
+        1,
+        2,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "val": [
+        4
+      ],
+      "test": [
+        3
+      ]
+    },
+    {
+      "train": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "val": [
+        5
+      ],
+      "test": [
+        4
+      ]
+    },
+    {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10
+      ],
+      "val": [
+        6
+      ],
+      "test": [
+        5
+      ]
+    },
+    {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10
+      ],
+      "val": [
+        7
+      ],
+      "test": [
+        6
+      ]
+    },
+    {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10
+      ],
+      "val": [
+        8
+      ],
+      "test": [
+        7
+      ]
+    },
+    {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        10
+      ],
+      "val": [
+        9
+      ],
+      "test": [
+        8
+      ]
+    },
+    {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "val": [
+        10
+      ],
+      "test": [
+        9
+      ]
+    },
+    {
+      "train": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "val": [
+        1
+      ],
+      "test": [
+        10
+      ]
+    }
+  ]
+}

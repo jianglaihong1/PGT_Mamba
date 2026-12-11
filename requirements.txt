@@ -1,0 +1,7 @@
+# Tested with Python 3.11, PyTorch 2.5.0+cu124, CUDA 12.4 (Linux).
+# Install PyTorch first; see README.md. Install CUDA extensions last.
+numpy==2.1.2
+scipy==1.17.1
+einops==0.8.2
+pyedflib==0.1.42
+mne==1.12.0

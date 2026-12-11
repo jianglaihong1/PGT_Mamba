@@ -1,0 +1,69 @@
+{
+  "seed": 42,
+  "model": {
+    "dim": 128,
+    "dropout": 0.05,
+    "patch_size": 25,
+    "patch_stride": 25,
+    "raw_kernels": [
+      25,
+      50,
+      100
+    ],
+    "token_kernels": [
+      3,
+      7,
+      15
+    ],
+    "sample_rate": 100.0,
+    "spindle_seconds": 1.0,
+    "k_seconds": 1.5,
+    "state": 16,
+    "convolution": 4,
+    "expand": 2,
+    "epoch_layers": 6,
+    "sequence_layers": 2,
+    "attention_heads": 4,
+    "attention_layers": 2,
+    "sequence_epochs": 10,
+    "projection_dim": 128
+  },
+  "training": {
+    "batch_size": 64,
+    "num_workers": 0,
+    "weight_decay": 0.0001,
+    "unfreeze_last_layers": 2
+  },
+  "stages": {
+    "pretrain": {
+      "epochs": 500,
+      "lr": 0.0005,
+      "validate_every": 50,
+      "patience": 20,
+      "delta": 0.0,
+      "select": "loss",
+      "temperature": 0.07
+    },
+    "finetune": {
+      "epochs": 500,
+      "lr": 0.0005,
+      "validate_every": 500,
+      "patience": 20,
+      "delta": 0.0,
+      "select": "loss",
+      "gamma": 2.0,
+      "coefficient": 2.0,
+      "true_boost": 1.5
+    },
+    "refine": {
+      "epochs": 30,
+      "lr": 5e-05,
+      "validate_every": 500,
+      "patience": 12,
+      "delta": 1e-08,
+      "select": "accuracy",
+      "cosine_min_ratio": 0.1,
+      "initial_validation": true
+    }
+  }
+}

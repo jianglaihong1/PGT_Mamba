@@ -1,0 +1,5 @@
+{
+  "base": "protocol.json",
+  "name": "PGT-Mamba-isruc3",
+  "splits": "../splits/isruc3.json"
+}

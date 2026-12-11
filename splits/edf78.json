@@ -1,0 +1,1637 @@
+{
+  "dataset": "Sleep-EDF-2018",
+  "channel": "Fpz-Cz",
+  "sample_rate": 100,
+  "sequence_epochs": 10,
+  "expected_epochs": 199352,
+  "expected_targets": 197975,
+  "recordings": [
+    {
+      "file": "SC4001E0.npz",
+      "subject": 0,
+      "epochs": 841
+    },
+    {
+      "file": "SC4002E0.npz",
+      "subject": 0,
+      "epochs": 1127
+    },
+    {
+      "file": "SC4011E0.npz",
+      "subject": 1,
+      "epochs": 1103
+    },
+    {
+      "file": "SC4012E0.npz",
+      "subject": 1,
+      "epochs": 2265
+    },
+    {
+      "file": "SC4021E0.npz",
+      "subject": 2,
+      "epochs": 1025
+    },
+    {
+      "file": "SC4022E0.npz",
+      "subject": 2,
+      "epochs": 1009
+    },
+    {
+      "file": "SC4031E0.npz",
+      "subject": 3,
+      "epochs": 952
+    },
+    {
+      "file": "SC4032E0.npz",
+      "subject": 3,
+      "epochs": 911
+    },
+    {
+      "file": "SC4041E0.npz",
+      "subject": 4,
+      "epochs": 1235
+    },
+    {
+      "file": "SC4042E0.npz",
+      "subject": 4,
+      "epochs": 1200
+    },
+    {
+      "file": "SC4051E0.npz",
+      "subject": 5,
+      "epochs": 672
+    },
+    {
+      "file": "SC4052E0.npz",
+      "subject": 5,
+      "epochs": 1246
+    },
+    {
+      "file": "SC4061E0.npz",
+      "subject": 6,
+      "epochs": 843
+    },
+    {
+      "file": "SC4062E0.npz",
+      "subject": 6,
+      "epochs": 1016
+    },
+    {
+      "file": "SC4071E0.npz",
+      "subject": 7,
+      "epochs": 976
+    },
+    {
+      "file": "SC4072E0.npz",
+      "subject": 7,
+      "epochs": 1273
+    },
+    {
+      "file": "SC4081E0.npz",
+      "subject": 8,
+      "epochs": 1134
+    },
+    {
+      "file": "SC4082E0.npz",
+      "subject": 8,
+      "epochs": 1054
+    },
+    {
+      "file": "SC4091E0.npz",
+      "subject": 9,
+      "epochs": 1132
+    },
+    {
+      "file": "SC4092E0.npz",
+      "subject": 9,
+      "epochs": 1207
+    },
+    {
+      "file": "SC4101E0.npz",
+      "subject": 10,
+      "epochs": 1104
+    },
+    {
+      "file": "SC4102E0.npz",
+      "subject": 10,
+      "epochs": 1092
+    },
+    {
+      "file": "SC4111E0.npz",
+      "subject": 11,
+      "epochs": 928
+    },
+    {
+      "file": "SC4112E0.npz",
+      "subject": 11,
+      "epochs": 802
+    },
+    {
+      "file": "SC4121E0.npz",
+      "subject": 12,
+      "epochs": 1783
+    },
+    {
+      "file": "SC4122E0.npz",
+      "subject": 12,
+      "epochs": 977
+    },
+    {
+      "file": "SC4131E0.npz",
+      "subject": 13,
+      "epochs": 1028
+    },
+    {
+      "file": "SC4141E0.npz",
+      "subject": 14,
+      "epochs": 1004
+    },
+    {
+      "file": "SC4142E0.npz",
+      "subject": 14,
+      "epochs": 952
+    },
+    {
+      "file": "SC4151E0.npz",
+      "subject": 15,
+      "epochs": 952
+    },
+    {
+      "file": "SC4152E0.npz",
+      "subject": 15,
+      "epochs": 1762
+    },
+    {
+      "file": "SC4161E0.npz",
+      "subject": 16,
+      "epochs": 1144
+    },
+    {
+      "file": "SC4162E0.npz",
+      "subject": 16,
+      "epochs": 1003
+    },
+    {
+      "file": "SC4171E0.npz",
+      "subject": 17,
+      "epochs": 1002
+    },
+    {
+      "file": "SC4172E0.npz",
+      "subject": 17,
+      "epochs": 1773
+    },
+    {
+      "file": "SC4181E0.npz",
+      "subject": 18,
+      "epochs": 964
+    },
+    {
+      "file": "SC4182E0.npz",
+      "subject": 18,
+      "epochs": 920
+    },
+    {
+      "file": "SC4191E0.npz",
+      "subject": 19,
+      "epochs": 1535
+    },
+    {
+      "file": "SC4192E0.npz",
+      "subject": 19,
+      "epochs": 1274
+    },
+    {
+      "file": "SC4201E0.npz",
+      "subject": 20,
+      "epochs": 1022
+    },
+    {
+      "file": "SC4202E0.npz",
+      "subject": 20,
+      "epochs": 1021
+    },
+    {
+      "file": "SC4211E0.npz",
+      "subject": 21,
+      "epochs": 1578
+    },
+    {
+      "file": "SC4212E0.npz",
+      "subject": 21,
+      "epochs": 808
+    },
+    {
+      "file": "SC4221E0.npz",
+      "subject": 22,
+      "epochs": 1099
+    },
+    {
+      "file": "SC4222E0.npz",
+      "subject": 22,
+      "epochs": 1108
+    },
+    {
+      "file": "SC4231E0.npz",
+      "subject": 23,
+      "epochs": 904
+    },
+    {
+      "file": "SC4232E0.npz",
+      "subject": 23,
+      "epochs": 1729
+    },
+    {
+      "file": "SC4241E0.npz",
+      "subject": 24,
+      "epochs": 1673
+    },
+    {
+      "file": "SC4242E0.npz",
+      "subject": 24,
+      "epochs": 1775
+    },
+    {
+      "file": "SC4251E0.npz",
+      "subject": 25,
+      "epochs": 972
+    },
+    {
+      "file": "SC4252E0.npz",
+      "subject": 25,
+      "epochs": 1020
+    },
+    {
+      "file": "SC4261F0.npz",
+      "subject": 26,
+      "epochs": 1597
+    },
+    {
+      "file": "SC4262F0.npz",
+      "subject": 26,
+      "epochs": 980
+    },
+    {
+      "file": "SC4271F0.npz",
+      "subject": 27,
+      "epochs": 1052
+    },
+    {
+      "file": "SC4272F0.npz",
+      "subject": 27,
+      "epochs": 1090
+    },
+    {
+      "file": "SC4281G0.npz",
+      "subject": 28,
+      "epochs": 1127
+    },
+    {
+      "file": "SC4282G0.npz",
+      "subject": 28,
+      "epochs": 1070
+    },
+    {
+      "file": "SC4291G0.npz",
+      "subject": 29,
+      "epochs": 1131
+    },
+    {
+      "file": "SC4292G0.npz",
+      "subject": 29,
+      "epochs": 1605
+    },
+    {
+      "file": "SC4301E0.npz",
+      "subject": 30,
+      "epochs": 929
+    },
+    {
+      "file": "SC4302E0.npz",
+      "subject": 30,
+      "epochs": 854
+    },
+    {
+      "file": "SC4311E0.npz",
+      "subject": 31,
+      "epochs": 1054
+    },
+    {
+      "file": "SC4312E0.npz",
+      "subject": 31,
+      "epochs": 1181
+    },
+    {
+      "file": "SC4321E0.npz",
+      "subject": 32,
+      "epochs": 1560
+    },
+    {
+      "file": "SC4322E0.npz",
+      "subject": 32,
+      "epochs": 1021
+    },
+    {
+      "file": "SC4331F0.npz",
+      "subject": 33,
+      "epochs": 1888
+    },
+    {
+      "file": "SC4332F0.npz",
+      "subject": 33,
+      "epochs": 1312
+    },
+    {
+      "file": "SC4341F0.npz",
+      "subject": 34,
+      "epochs": 1501
+    },
+    {
+      "file": "SC4342F0.npz",
+      "subject": 34,
+      "epochs": 1582
+    },
+    {
+      "file": "SC4351F0.npz",
+      "subject": 35,
+      "epochs": 976
+    },
+    {
+      "file": "SC4352F0.npz",
+      "subject": 35,
+      "epochs": 963
+    },
+    {
+      "file": "SC4362F0.npz",
+      "subject": 36,
+      "epochs": 824
+    },
+    {
+      "file": "SC4371F0.npz",
+      "subject": 37,
+      "epochs": 918
+    },
+    {
+      "file": "SC4372F0.npz",
+      "subject": 37,
+      "epochs": 1509
+    },
+    {
+      "file": "SC4381F0.npz",
+      "subject": 38,
+      "epochs": 1776
+    },
+    {
+      "file": "SC4382F0.npz",
+      "subject": 38,
+      "epochs": 1871
+    },
+    {
+      "file": "SC4401E0.npz",
+      "subject": 40,
+      "epochs": 1064
+    },
+    {
+      "file": "SC4402E0.npz",
+      "subject": 40,
+      "epochs": 1072
+    },
+    {
+      "file": "SC4411E0.npz",
+      "subject": 41,
+      "epochs": 1078
+    },
+    {
+      "file": "SC4412E0.npz",
+      "subject": 41,
+      "epochs": 1939
+    },
+    {
+      "file": "SC4421E0.npz",
+      "subject": 42,
+      "epochs": 785
+    },
+    {
+      "file": "SC4422E0.npz",
+      "subject": 42,
+      "epochs": 884
+    },
+    {
+      "file": "SC4431E0.npz",
+      "subject": 43,
+      "epochs": 1594
+    },
+    {
+      "file": "SC4432E0.npz",
+      "subject": 43,
+      "epochs": 962
+    },
+    {
+      "file": "SC4441E0.npz",
+      "subject": 44,
+      "epochs": 1195
+    },
+    {
+      "file": "SC4442E0.npz",
+      "subject": 44,
+      "epochs": 1092
+    },
+    {
+      "file": "SC4451F0.npz",
+      "subject": 45,
+      "epochs": 1208
+    },
+    {
+      "file": "SC4452F0.npz",
+      "subject": 45,
+      "epochs": 1166
+    },
+    {
+      "file": "SC4461F0.npz",
+      "subject": 46,
+      "epochs": 983
+    },
+    {
+      "file": "SC4462F0.npz",
+      "subject": 46,
+      "epochs": 1022
+    },
+    {
+      "file": "SC4471F0.npz",
+      "subject": 47,
+      "epochs": 1187
+    },
+    {
+      "file": "SC4472F0.npz",
+      "subject": 47,
+      "epochs": 2161
+    },
+    {
+      "file": "SC4481F0.npz",
+      "subject": 48,
+      "epochs": 2027
+    },
+    {
+      "file": "SC4482F0.npz",
+      "subject": 48,
+      "epochs": 1910
+    },
+    {
+      "file": "SC4491G0.npz",
+      "subject": 49,
+      "epochs": 1101
+    },
+    {
+      "file": "SC4492G0.npz",
+      "subject": 49,
+      "epochs": 1040
+    },
+    {
+      "file": "SC4501E0.npz",
+      "subject": 50,
+      "epochs": 1326
+    },
+    {
+      "file": "SC4502E0.npz",
+      "subject": 50,
+      "epochs": 1103
+    },
+    {
+      "file": "SC4511E0.npz",
+      "subject": 51,
+      "epochs": 1087
+    },
+    {
+      "file": "SC4512E0.npz",
+      "subject": 51,
+      "epochs": 954
+    },
+    {
+      "file": "SC4522E0.npz",
+      "subject": 52,
+      "epochs": 997
+    },
+    {
+      "file": "SC4531E0.npz",
+      "subject": 53,
+      "epochs": 1096
+    },
+    {
+      "file": "SC4532E0.npz",
+      "subject": 53,
+      "epochs": 1056
+    },
+    {
+      "file": "SC4541F0.npz",
+      "subject": 54,
+      "epochs": 1716
+    },
+    {
+      "file": "SC4542F0.npz",
+      "subject": 54,
+      "epochs": 1148
+    },
+    {
+      "file": "SC4551F0.npz",
+      "subject": 55,
+      "epochs": 1047
+    },
+    {
+      "file": "SC4552F0.npz",
+      "subject": 55,
+      "epochs": 1090
+    },
+    {
+      "file": "SC4561F0.npz",
+      "subject": 56,
+      "epochs": 1237
+    },
+    {
+      "file": "SC4562F0.npz",
+      "subject": 56,
+      "epochs": 1148
+    },
+    {
+      "file": "SC4571F0.npz",
+      "subject": 57,
+      "epochs": 1287
+    },
+    {
+      "file": "SC4572F0.npz",
+      "subject": 57,
+      "epochs": 1095
+    },
+    {
+      "file": "SC4581G0.npz",
+      "subject": 58,
+      "epochs": 1095
+    },
+    {
+      "file": "SC4582G0.npz",
+      "subject": 58,
+      "epochs": 1175
+    },
+    {
+      "file": "SC4591G0.npz",
+      "subject": 59,
+      "epochs": 1840
+    },
+    {
+      "file": "SC4592G0.npz",
+      "subject": 59,
+      "epochs": 1231
+    },
+    {
+      "file": "SC4601E0.npz",
+      "subject": 60,
+      "epochs": 1349
+    },
+    {
+      "file": "SC4602E0.npz",
+      "subject": 60,
+      "epochs": 2043
+    },
+    {
+      "file": "SC4611E0.npz",
+      "subject": 61,
+      "epochs": 1652
+    },
+    {
+      "file": "SC4612E0.npz",
+      "subject": 61,
+      "epochs": 1062
+    },
+    {
+      "file": "SC4621E0.npz",
+      "subject": 62,
+      "epochs": 1445
+    },
+    {
+      "file": "SC4622E0.npz",
+      "subject": 62,
+      "epochs": 1823
+    },
+    {
+      "file": "SC4631E0.npz",
+      "subject": 63,
+      "epochs": 1063
+    },
+    {
+      "file": "SC4632E0.npz",
+      "subject": 63,
+      "epochs": 1107
+    },
+    {
+      "file": "SC4641E0.npz",
+      "subject": 64,
+      "epochs": 1271
+    },
+    {
+      "file": "SC4642E0.npz",
+      "subject": 64,
+      "epochs": 2049
+    },
+    {
+      "file": "SC4651E0.npz",
+      "subject": 65,
+      "epochs": 2644
+    },
+    {
+      "file": "SC4652E0.npz",
+      "subject": 65,
+      "epochs": 1929
+    },
+    {
+      "file": "SC4661E0.npz",
+      "subject": 66,
+      "epochs": 2026
+    },
+    {
+      "file": "SC4662E0.npz",
+      "subject": 66,
+      "epochs": 1994
+    },
+    {
+      "file": "SC4671G0.npz",
+      "subject": 67,
+      "epochs": 1968
+    },
+    {
+      "file": "SC4672G0.npz",
+      "subject": 67,
+      "epochs": 1021
+    },
+    {
+      "file": "SC4701E0.npz",
+      "subject": 70,
+      "epochs": 1717
+    },
+    {
+      "file": "SC4702E0.npz",
+      "subject": 70,
+      "epochs": 1515
+    },
+    {
+      "file": "SC4711E0.npz",
+      "subject": 71,
+      "epochs": 1413
+    },
+    {
+      "file": "SC4712E0.npz",
+      "subject": 71,
+      "epochs": 1241
+    },
+    {
+      "file": "SC4721E0.npz",
+      "subject": 72,
+      "epochs": 1031
+    },
+    {
+      "file": "SC4722E0.npz",
+      "subject": 72,
+      "epochs": 1130
+    },
+    {
+      "file": "SC4731E0.npz",
+      "subject": 73,
+      "epochs": 2667
+    },
+    {
+      "file": "SC4732E0.npz",
+      "subject": 73,
+      "epochs": 2318
+    },
+    {
+      "file": "SC4741E0.npz",
+      "subject": 74,
+      "epochs": 2210
+    },
+    {
+      "file": "SC4742E0.npz",
+      "subject": 74,
+      "epochs": 1063
+    },
+    {
+      "file": "SC4751E0.npz",
+      "subject": 75,
+      "epochs": 2044
+    },
+    {
+      "file": "SC4752E0.npz",
+      "subject": 75,
+      "epochs": 1049
+    },
+    {
+      "file": "SC4761E0.npz",
+      "subject": 76,
+      "epochs": 1683
+    },
+    {
+      "file": "SC4762E0.npz",
+      "subject": 76,
+      "epochs": 2662
+    },
+    {
+      "file": "SC4771G0.npz",
+      "subject": 77,
+      "epochs": 1325
+    },
+    {
+      "file": "SC4772G0.npz",
+      "subject": 77,
+      "epochs": 1324
+    },
+    {
+      "file": "SC4801G0.npz",
+      "subject": 80,
+      "epochs": 1241
+    },
+    {
+      "file": "SC4802G0.npz",
+      "subject": 80,
+      "epochs": 1229
+    },
+    {
+      "file": "SC4811G0.npz",
+      "subject": 81,
+      "epochs": 1293
+    },
+    {
+      "file": "SC4812G0.npz",
+      "subject": 81,
+      "epochs": 1183
+    },
+    {
+      "file": "SC4821G0.npz",
+      "subject": 82,
+      "epochs": 1704
+    },
+    {
+      "file": "SC4822G0.npz",
+      "subject": 82,
+      "epochs": 1366
+    }
+  ],
+  "folds": [
+    {
+      "train": [
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        59,
+        60,
+        61,
+        62,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        80,
+        81,
+        82
+      ],
+      "val": [
+        30,
+        8,
+        58,
+        12,
+        63,
+        26,
+        18
+      ],
+      "test": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        16,
+        17,
+        18,
+        19,
+        20,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        52,
+        53,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        75,
+        76,
+        77,
+        80,
+        81,
+        82
+      ],
+      "val": [
+        51,
+        62,
+        54,
+        50,
+        21,
+        5,
+        74
+      ],
+      "test": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ]
+    },
+    {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        54,
+        55,
+        56,
+        58,
+        59,
+        60,
+        61,
+        62,
+        64,
+        65,
+        67,
+        70,
+        71,
+        72,
+        74,
+        75,
+        76,
+        77,
+        80,
+        81,
+        82
+      ],
+      "val": [
+        0,
+        66,
+        73,
+        57,
+        63,
+        53,
+        34
+      ],
+      "test": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        32,
+        33,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        75,
+        76,
+        77,
+        80,
+        82
+      ],
+      "val": [
+        5,
+        34,
+        46,
+        74,
+        35,
+        56,
+        81
+      ],
+      "test": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        75,
+        76,
+        80,
+        81,
+        82
+      ],
+      "val": [
+        10,
+        20,
+        13,
+        74,
+        47,
+        51,
+        77
+      ],
+      "test": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40
+      ]
+    },
+    {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        37,
+        38,
+        49,
+        50,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        73,
+        75,
+        76,
+        80,
+        81,
+        82
+      ],
+      "val": [
+        51,
+        36,
+        5,
+        77,
+        40,
+        74,
+        72
+      ],
+      "test": [
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ]
+    },
+    {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        46,
+        47,
+        57,
+        58,
+        59,
+        60,
+        61,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        80,
+        81,
+        82
+      ],
+      "val": [
+        45,
+        8,
+        36,
+        24,
+        10,
+        62,
+        48
+      ],
+      "test": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56
+      ]
+    },
+    {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        25,
+        26,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        80,
+        81,
+        82
+      ],
+      "val": [
+        77,
+        11,
+        24,
+        48,
+        22,
+        27,
+        14
+      ],
+      "test": [
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64
+      ]
+    },
+    {
+      "train": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        46,
+        48,
+        49,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        74,
+        75,
+        76,
+        77,
+        81,
+        82
+      ],
+      "val": [
+        8,
+        45,
+        17,
+        80,
+        47,
+        36,
+        50
+      ],
+      "test": [
+        65,
+        66,
+        67,
+        70,
+        71,
+        72,
+        73
+      ]
+    },
+    {
+      "train": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        23,
+        24,
+        25,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        70,
+        72,
+        73
+      ],
+      "val": [
+        71,
+        26,
+        46,
+        0,
+        14,
+        22,
+        54
+      ],
+      "test": [
+        74,
+        75,
+        76,
+        77,
+        80,
+        81,
+        82
+      ]
+    }
+  ]
+}

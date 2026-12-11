@@ -1,0 +1,5 @@
+{
+  "base": "protocol.json",
+  "name": "PGT-Mamba-edf20",
+  "splits": "../splits/edf20.json"
+}
